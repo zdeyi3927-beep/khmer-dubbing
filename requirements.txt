@@ -1,0 +1,8 @@
+faster-whisper
+edge-tts
+deep-translator
+demucs
+librosa
+soundfile
+numpy
+gradio
